@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="output.css">
+</head>
+
+<body>
+
+    <div class="body  w-full min-h-screen">
+
+
+
+        <p class="text-center text-3xl  font-extrabold text-black ">Music Player <span> <i class="fa-solid fa-music </span>"></i></p>
+
+        <div
+            class="container w-[400px] m-auto gap-3 mt-4 bg-amber-50  flex flex-col justify-center  h-[650px] overflow-visible">
+
+            <div class="container-child w-[80%] h-[300px] text-center ml-[50px] ">
+                <img class=" move h-full object-cover rounded-full " src="womensong.jpg" alt="song theme">
+            </div>
+
+            <div class="text-center  text-2xl font-semibold font-sans">
+                <P class="songname">Song:</P>
+                <P class="artist text-nowrap">Artist</P>
+            </div>
+
+            <div class="last flex gap-9 items-center p-3 mt-3 ml-6 ">
+                <img class="autoplay h-[20px] w-[20px] mt-2 " src="pajamas--autoplay.svg">
+                <i class="fa-solid back fa-backward-fast text-3xl"></i>
+                <i class="fa-solid fa-play text-6xl play "></i>
+                <i class="fa-solid fa-pause hidden! stop text-6xl"></i>
+                <i class="fa-solid forward fa-forward-fast text-3xl"></i>
+
+            </div>
+
+            <div class="h-auto">
+
+                <audio controls class="w-full song hidden ">
+                    <source src="Doja_Cat_-_Women_Bootleg_remix_Mikxxz_(mp3.pm).mp3" type="audio/mpeg">
+
+                </audio>
+               
+
+
+            </div>
+
+             <div id="progress " class="">
+                    <input class="" type="range" id="bar" value="0">
+                </div>
+                <div class="time">
+                    <span id="currentTime"></span>
+                    <span id="duration"></span>
+                </div>
+
+
+
+            <div class="volume-div flex gap-2.5 mt-3.5 justify-center items-center">
+                <i class="fa-solid volume-btn  fa-volume text-3xl text-blue-700"></i>
+                <input type="range" min="0" max="1" step="0.1" value="1" id="volume-slider">
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="data.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>

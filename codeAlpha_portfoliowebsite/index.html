@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio Website</title>
+    <link rel="stylesheet" href="index.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css"
+        integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+
+<body>
+
+    <div id="header">
+
+        <div class="container">
+            <nav>
+                <div class="img">
+                </div>
+<i class="fa-solid fa-bars" onclick = "openmenu()"></i>
+                <ul class = "list-open">
+                    <li><a href="#header">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#projects">Projects</a></li>
+                    <li><a href="#achievements">Achievements</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <i class="fa-solid fa-xmark" onclick = "closemenu()"></i>
+                </ul>
+
+            </nav>
+
+            <div class="header-txt">
+                <p>BCA Student | Aspiring Full Stack Developer</p>
+                <h1>Hi, I'm <span>Suhani</span><br />
+                    Crafting Clean & Creative Websites | Turning ideas into <br>interactive web experiences.
+                </h1>
+            </div>
+        </div>
+
+    </div>
+
+    <div id="about">
+        <div class="container">
+            <div class="row">
+
+                <div class="about-col-1">
+                    <img src="womenlaptop.webp" alt="">
+                </div>
+
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi, I'm Suhani, a dedicated BCA student with a strong interest in web development. I love
+                        learning new technologies, building creative projects, and improving my coding skills every day.
+                        I'm always excited to take on new challenges and grow as a developer.My goal is to create
+                        digital experiences that are both functional and visually appealing.</p>
+
+
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="openTab('skills')">Skills</p>
+                        <p class="tab-links" onclick="openTab('Experience')">Experience</p>
+                        <p class="tab-links" onclick="openTab('Education')">Education</p>
+                    </div>
+
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>Frontend Development</span><br>Building responsive, modern, and user-friendly web
+                                interfaces.</li>
+                            <li><span>Python Basics</span><br>Writing clean and efficient Python code for
+                                problem-solving and automation.</li>
+                            <li><span>Problem Solving</span><br>Solving coding challenges with logical thinking and
+                                optimized solutions.</span></li>
+
+
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="Experience">
+                        <ul>
+                            <li><span>Aspiring Full Stack Developer 2025 - Present</span><br>Building responsive web
+                                applications and continuously improving my skills through personal projects and hands-on
+                                learning.</li>
+                            <li><span>Fresher | BCA Student</span><br>Developing personal web projects using HTML, CSS,
+                                JavaScript, Tailwind CSS</li>
+                            <li><span>Personal Projects</span><br>Solving coding challenges with logical thinking and
+                                optimized solutions.</span></li>
+
+
+                        </ul>
+                    </div>
+
+                    <div class="tab-contents" id="Education">
+                        <ul>
+                            <li><span>Bachelor of Computer Applications (BCA)</span><br>Tula's University, Dehradun |
+                                2025 - Present</li>
+                            <li><span>Senior Secondary (CBSE)</span><br>Daffodils Academy | 2025</li>
+                            <li><span>Secondary (UK Board)</span><br>RSPS | 2023</span></li>
+
+
+                        </ul>
+                    </div>
+
+                </div>
+
+
+
+            </div>
+        </div>
+
+
+    </div>
+
+    <div id="projects">
+        <div class="container">
+
+            <h1
+                style="font-weight: 400; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;">
+                projects</h1>
+            <div class="grid">
+
+                <div class="project-container">
+                    <h2>Simple Calculator</h2>
+                    <p>Developed a responsive calculator using HTML, CSS, and JavaScript.
+                        Supports basic arithmetic operations with a clean user interface.
+                        Built to strengthen JavaScript logic and DOM manipulation skills.</p>
+                    <a href="">View on Github</a>
+
+                </div>
+
+                <div class="project-container">
+                    <h2>To-Do List </h2>
+                    <p>Created a task management application using HTML, CSS, and JavaScript.
+                        Users can add, complete, and delete tasks with ease.
+                        Focused on improving DOM manipulation and local storage concepts.</p>
+                    <a href="">View on Github</a>
+                </div>
+
+                <div class="project-container">
+                    <h2>Weather App</h2>
+                    <p>Built a weather application that displays real-time weather information using an API.
+                        Shows temperature, weather conditions, and location-based forecasts.
+                        Enhanced API integration and asynchronous JavaScript skills.</p>
+                    <a href="">View on Github</a>
+                </div>
+
+
+            </div>
+
+        </div>
+    </div>
+
+    <div id="achievements">
+        <div class="container">
+
+            <h1>Achievements</h1>
+            <div class="box">
+                <button class="button1 btn">Certificates</button>
+                <button class="button2 btn">Internship</button>
+                <button class="button3 btn">Job Offer</button>
+            </div>
+
+            <div class="show-ach">
+                <div class="grid-container grid-hide grid-no">
+                    <div class="cert-card">
+                        <img src="cert.png" alt="">
+                        <p>Certificate of Completing Python for Machine Learning</p>
+                        <a href="">View Certificate</a>
+                    </div>
+                    <div class="cert-card">
+
+                        <img src="cert.png" alt="">
+                        <p>Certificate of Completing Python in Machine Learning</p>
+                        <a href="">View Certificate</a>
+                    </div>
+                    <div class="cert-card">
+
+                        <img src="cert.png" alt="">
+                        <p>Certificate of Completing Python in Machine Learning</p>
+                        <a href="">View Certificate</a>
+                    </div>
+                </div>
+            </div>
+            <div class="certificateabout">
+                <span>Summary</span>
+                <p> I have completed various certifications and online courses to enhance my technical knowledge and
+                    improve my development skills. These certificates represent my continuous learning journey in areas
+                    like web development, programming, and modern technologies. I am always eager to explore new
+                    concepts and upgrade my skills to stay updated with the evolving tech industry.</p>
+            </div>
+
+        </div>
+
+    </div>
+
+    <div id="contact">
+        <div class="container">
+
+            <div class="row">
+                <div class="col1">
+
+                    <h1>Contact Me</h1>
+
+                    <p> <span><i class="fa-solid fa-paper-plane"></i></span> contact@example.com</p>
+                    <p><span><i class="fa-solid fa-square-phone"></i></span>0123456789</p>
+
+                    <div class="flex-icon">
+                        <a><i class="fa-brands fa-facebook"></i></a>
+                        <a><i class="fa-brands fa-twitter"></i></a>
+                        <a><i class="fa-brands fa-instagram"></i></a>
+                        <a><i class="fa-brands fa-linkedin"></i></a>
+                    </div>
+
+                   <a href="SuhaniResume.jpeg" download> <button  class="button">Download CV</button></a>
+
+                </div>
+                <div class="col2">
+                    <form action="">
+                        <input type="text" placeholder="Your Name">
+                        <input type="email" placeholder="Your Email">
+                        <textarea name="message" rows="6" placeholder="Your Message"></textarea>
+                        <button type="submit" class="button">Submit</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div id="copyright">
+            <p>copyright <i class="fa-regular fa-copyright"></i> 2026 Suhani Rawat. All Rights Reserved. </p>
+        </div>
+
+
+
+
+
+        <script src="index.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,213 @@
+@import "tailwindcss";
+
+
+
+#progress{
+    width : 100%;
+    position: relative;
+   }
+#bar{
+    appearance: none;
+    width : 70%;
+    height: 7px;
+    border-radius: 15px;
+    background: rgba(105, 106, 106, 0.078);
+    cursor: pointer;
+    overflow: hidden;
+    position: absolute;
+    left : 50px;
+    
+}
+#currenTime{
+    margin-left: 0;
+}
+.time{
+    display: flex;
+    width : 70%;
+    justify-content: space-between;
+    font-size: 14px;
+    margin: 0px auto 0;
+}
+
+#currentTime{
+    padding-right: 20px;
+    
+}
+#duration{
+    padding-left: 20px;
+}
+
+
+#bar::-webkit-slider-thumb{
+    appearance: none;
+    width: 1px;
+    height: 20px;
+    border-radius: 50%;
+    background: black;
+    box-shadow: -400px 0 0 400px #13016f;
+
+}
+
+@keyframes rotate {
+    0%{
+        transform: rotate(0);
+    }
+
+    100%{
+        transform: rotate(360deg);
+    }
+}
+
+.move {
+    animation: rotate 20s linear infinite;
+    animation-play-state: paused;
+}
+
+.move.run{
+    animation-play-state: running;
+}
+
+.play {
+    transition: transform 0.25s ease; 
+}
+
+.play:active{
+    transform: scale(0.85);
+}
+
+.stop {
+    transition: transform 0.25s ease; 
+}
+
+.stop:active{
+    transform: scale(0.85);
+}
+
+#volume-slider{
+ appearance: none;
+    width : 100%;
+    height: 20px;
+    border-radius: 15px;
+    background: rgb(225, 231, 228);
+    cursor: pointer;
+    overflow: hidden;
+
+}
+
+#volume-slider::-webkit-slider-thumb{
+    appearance: none;
+    width: 1px;
+    height: 20px;
+    border-radius: 50%;
+    background: black;
+    box-shadow: -400px 0 0 400px #000000;
+
+}
+
+
+.autoplay{
+    transition: transform 0.5s ease;
+}
+.autoplay:active{
+    transform: scale(0.5);
+}
+
+.forward{
+        transition: transform 0.5s ease;
+}
+
+.back{
+        transition: transform 0.5s ease;
+}
+
+.back:active{
+    transform: scale(0.5); 
+}
+
+.forward:active{
+    transform: scale(0.5); 
+}
+
+.autoplay.effect{
+ transform: rotate(180deg);
+
+}
+
+.shrink{
+animation: shrink 0.25s ease;
+}
+
+.container{
+    position: relative;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    border-radius: 16px;
+}
+
+.volume-div{
+    width : 70%;
+    height: 20px;
+    position : absolute;
+    /* right : 15px;
+    top:50%; */
+    transform: translateY(-50%) rotate(-90deg);
+    right : -180px;
+    top : 200px;
+}
+ 
+
+@keyframes shrink{
+0%{
+    transform: scale(1);
+}
+50%{
+    transform: scale(1.2);
+}
+100%{
+    transform: scale(1);
+}
+}
+.song{
+    width : 80%;
+    margin: auto;
+}
+
+
+@media only screen and (max-width : 550px)  {
+    .container{
+        width :auto !important;
+      }
+      .container-child img{
+        margin: 0 auto;
+      }
+      .last{
+        justify-content: space-evenly;
+        padding-right: 55px;
+        gap : 15px !important;
+        margin-right: 40px;
+      }
+      .volume-div{
+         right : -130px;
+      }
+
+}
+
+@media only screen and (max-width : 400px)  {
+  .volume-div{
+         right : -120px;
+      }
+ 
+.container{
+    justify-content: space-evenly;
+}
+  .last{
+    display: flex;
+    margin-left: 0px;
+        gap : 30px !important;
+        margin-right: 60px;
+        padding-right: 0px;
+      }
+
+      #progress{
+        padding-bottom: 30px;
+      }
+}

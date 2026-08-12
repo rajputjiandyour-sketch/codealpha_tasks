@@ -1,0 +1,558 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: 'poppins',sans-serif;
+    box-sizing: border-box;
+}
+body{
+    background: #080808;
+    color : white;
+}
+html{
+    scroll-behavior: smooth;
+}
+
+#header{
+    width: 100%;
+    height: 100vh;
+    background-image: url("suhani.jpg");
+    background-position: right center;
+   background-repeat: no-repeat;
+
+}
+
+.img{
+width: 150px;
+height: 150px;
+background-image: url(logoname.png);
+background-position: center;
+background-size: contain;
+padding-top: 10px;
+margin-top: 0px;
+position: relative;
+top : -40px;
+background-repeat: no-repeat;
+
+}
+
+nav{
+    display: flex;
+    align-items: flex-start;
+    justify-content : space-between;
+}
+
+.container{
+  padding : 10px 10%;  
+  
+  
+}
+.container nav ul li{
+    display: inline-block;
+    list-style: none;
+    margin  : 10px 0px 0px 30px;
+}
+
+.container nav ul li a {
+    text-decoration: none;
+    color : #fff;
+    font-size: 18px;
+    position: relative;
+}
+
+.container ul li a::after{
+    content : "";
+    width: 0;
+    height: 1px;
+    position: absolute;
+    left: 0;
+    bottom: -6px;
+    background : #eb2564;
+    transition: 0.5s;
+}
+
+.container ul li a:hover::after{
+    width : 100%;
+}
+
+.header-txt{
+    margin-top: 30px;
+    line-height: 50px;
+    padding-top: 30px;
+} 
+.header-txt>p{
+font-size: 18px;
+
+}
+.header-txt span{
+color : #fc0956
+}
+
+#about{
+    color: #ababab;
+    padding-top : 30px;
+}
+.about-col-1  {
+background-color: #181717;
+flex-basis: 35%;
+border-radius: 20px;
+padding-top: 50px;
+}
+.about-col-1 img{
+    width: 100%;
+
+}
+
+.row{
+    display: flex;
+    
+    justify-content: space-between;
+    flex-wrap: wrap;
+  
+}
+
+.about-col-2 {
+  
+    flex-basis: 50%;
+    
+}
+.about-col-2 p {
+padding-top: 10px;
+line-height: 25px;
+}
+
+
+.sub-title{
+    font-size: 50px;
+    font-weight: 600;
+    color : white;
+}
+
+.tab-titles{
+    display: flex;
+    margin: 20px 0 40px;
+}
+.tab-links{
+    margin-right: 40px;
+    cursor: pointer;
+    font-size : 18px;
+    font-weight: 500;
+    position: relative;
+}
+
+.tab-links::after{
+    content: "";
+    width : 0%;
+    height : 3px;
+    background: #ee175b;
+    position: absolute;
+    left: 0px;
+    bottom : -3px;
+    transition: 0.5s;
+
+}
+
+.tab-links.active-link::after{
+    width : 50%
+}
+
+.tab-contents li span{
+    color :  #bf4769;
+    font-size : 14px;
+}
+.tab-contents li{
+    margin-top: 20px;
+    display: none;
+}
+ .active-tab li{
+    display: block;
+}
+#projects h1{
+    text-align: center;
+    font-size: 4rem;
+}
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(200px,1fr));
+ gap : 3rem;
+ margin-top: 5rem;
+}
+#projects{
+    padding-top: 30px;
+}
+
+.project-container{
+    border-radius: 15px;
+    height: 20vw;
+    color: rgb(249, 250, 249);
+    background-color: #282727;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding : 3rem;
+    transition: transform 0.5s , background 0.5s;
+}
+
+.project-container:hover{
+    transform: translateY(-20px);
+    background :#eb2564;
+}
+.project-container p{
+    font-family : sans-serif;
+    font-size: 14px;
+    line-height: 1.3rem;
+}
+
+.project-container h2{
+    font-weight: bolder;
+    font-size: 25px;
+}
+
+.animation{
+    transform: translateY(-20px);
+    background :#eb2564;
+    transition: 0.5s;
+}
+
+#achievements h1{
+    font-size: 3rem;
+    padding-top : 3rem;
+}
+
+.box{
+    padding-top : 20px;
+    overflow: hidden;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+  
+}
+.box button{
+    padding : 15px 40px;
+    background-color: #ac2631;
+    border-radius: 10px;
+    border : none;
+    color : white;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.show-ach{
+    position: relative;
+    margin-top: 5px;
+}
+
+
+
+
+.cert-card{
+    background: #181717;
+    border-radius : 10px;
+     padding : 1rem;
+     box-shadow: 0 4px 10px rgba(0,0,0,0.5);
+
+}
+.cert-card img{
+    width : 100%;
+    height: 150px;
+    border-radius: 8px;
+   
+}
+
+.cert-card a{
+    display: inline-block;
+    margin-top: 10px;
+    font-weight: 500;
+    color : rgb(236, 228, 237);
+    text-decoration: none;
+}
+
+.grid-container{  
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+    gap : 2rem;
+    display: grid;
+    transition: opacity 0.5s , transform 0.5s;
+}
+
+.grid-hide{
+opacity: 0;
+transform: translateY(-10px);
+}
+.grid-show{
+    opacity: 1;
+    transform: translateY(10px);
+}
+.grid-no{
+    display: none;
+}
+
+
+.show-ach span{
+    text-align: center;
+    margin-top  : 10px;
+    display: inline-block;
+}
+.show-ach{
+    text-align: center;
+    
+}
+
+
+
+.certificateabout span{
+font-size: 3rem;
+font-family: sans-serif;
+}
+.certificateabout{
+    width : 50%;
+    margin : 50px auto 10px;
+    background: rgb(32, 31, 31);
+    padding : 5rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.certificateabout{
+        transition: all 0.5s ease;
+}
+.certificateabout p{
+    margin-top: 2rem;
+    font-size: 15px;
+    color : rgb(248, 240, 240);
+}
+
+#contact{
+    padding-top: 80px;
+}
+.row{
+  display: flex;
+}
+
+.col1 h1{
+    padding-bottom: 15px;
+    color : white;
+    font-size: 45px;
+    font-weight: bolder;
+}
+.col1{
+    flex-basis: 35%;
+}
+
+.col1 p{
+    padding: 15px 0px 15px 0px;
+}
+
+.col2{
+    flex-basis : 65%;
+}
+
+.flex-icon{
+    display: flex;
+    gap : 20px;
+}
+.flex-icon i{
+    color :#ababab;
+    font-size: 20px;
+    padding-top : 10px;
+}
+
+.button{
+     padding : 15px 20px;
+    background-color :#fc0956;
+    border-radius: 10px;
+    border : none;
+    color : white;
+    cursor: pointer;
+    transition: transform 0.5s;
+    margin: 20px 0;
+}
+.button:hover{
+    transform: translateY(-5px);
+}
+.col1 p span{
+    color :#ee175b;
+    font-size: 16px;
+    padding-right: 5px;
+
+}
+
+form input , form textarea{
+    width : 100%;
+    color :#858484;
+    background: #1a1919;
+    margin-bottom: 10px;
+    outline : none;
+    border : none;
+    padding : 10px;
+}
+
+form .button{
+    padding : 15px 40px;
+    background :#ac063b
+}
+
+#copyright {
+    margin-top: 30px;
+padding : 20px;
+background: #1f1e1e;
+}
+
+#copyright p{
+    font-size: 14px;
+    text-align: center;
+}
+ nav .fa-bars{
+    margin : 15px 0px;
+    display: none;
+}
+nav .fa-solid{
+    display: none;
+}
+
+
+/* css for small screen */
+@media only screen and (max-width : 600px) {
+   nav .fa-bars{
+    margin : 15px 0px;
+    display: block;
+}
+
+    .header-txt{
+    margin-top: 50%;
+    line-height: 25px;
+    padding-top: 30px;
+    font-size: 18px;
+
+} 
+.header-txt>p{
+font-size: 14px;
+
+
+}
+#header{
+    background-image: url("responsiveSuhani.jpg");
+    background-position: right center;
+    background-repeat: no-repeat;
+    background-size: contain ;
+    
+}
+
+#header ul{
+    height : 100vh;
+    background: #f30450;
+    width : 150px;
+    padding-top : 40px;
+    position: fixed;
+    top : 0px;
+    right : -150px;
+    padding-right : 0px;
+    margin-right : 0px;
+    z-index : 2;
+}
+
+ul .fa-solid{
+    position: absolute;
+    top : 25px;
+    left : 25px;
+    font-weight: 800;
+    font-size: 19px;
+}
+
+#header ul li{
+    display: block;
+    padding-top: 17px;
+}
+.header-txt h1{
+    padding-top : 15px;
+    font-size: 16px;
+    line-height: 20px;
+    text-align: left;
+}
+
+.about-col-1 , .about-col-2{
+    flex-basis: 100%;
+
+}
+
+.about-col-2 p {
+padding-top: 20px;
+font-size: 14px;
+line-height: 18px;
+}
+.sub-title{
+    font-size: 30px;
+    padding-top : 25px;
+}
+
+#projects h1{
+    font-size: 2rem;
+}
+.project-container{
+height : fit-content;
+}
+
+#achievements h1{
+font-size: 30px;
+}
+
+.box button{
+    padding : 15px 20px;
+    background-color: #ac2631;
+    border-radius: 10px;
+    border : none;
+    color : white;
+    cursor: pointer;
+    transition: transform 0.5s;
+}
+
+.certificateabout{
+    width : 100%;
+    margin : 50px auto 10px;
+    background: rgb(32, 31, 31);
+    padding : 3rem;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.cert-card img{
+    height: 100px;
+}
+.grid-container{
+    gap: 1rem;
+    font-size: 14px;
+
+}
+.cert-card a{
+color: #0deacc;
+}
+
+.col1 , .col2 {
+    flex-basis: 100%;
+}
+.col1 h1{
+    font-size: 30px;
+}
+#contact{
+    padding-top: 40px;
+}
+.col1 p {
+    padding : 10px 0px 10px 0px;
+
+}
+.flex-icon{
+    display: flex;
+    gap : 5px;
+}
+
+#copyright p{
+    font-size: 13px;
+    text-align: center;
+}
+}
