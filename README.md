@@ -23,7 +23,7 @@ A personal portfolio website to showcase my projects, skills, and contact inform
   - Interactive navigation bar
   - Project showcase with links
  
-  - ### 4. Music Player
+  - ### 3. Music Player
 An interactive music player with playlist support.
 - **Tech Stack:** HTML, CSS, JavaScript,Tailwindcss
 - **Features:**
