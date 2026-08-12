@@ -1,28 +1,35 @@
-# Calculator App
+# CodeAlpha Tasks
+This repository contains multiple front-end development projects built as part of CodeAlpha tasks.  
+Each project has its own folder and README file with detailed instructions.
 
-A simple and responsive Calculator App built using HTML, CSS, and JavaScript.
+## 📂 Projects Included
 
-## Features
+### 1. Calculator App
+A JavaScript-based calculator that supports basic arithmetic and operator precedence.
+- **Tech Stack:** HTML, CSS, JavaScript
+- **Features:**
+  - Addition, subtraction, multiplication, division
+  - Operator precedence handling
+  - Responsive UI
+- **Folder:** `/codeAlpha_calculator`
 
-- Basic arithmetic operations: Addition, Subtraction, Multiplication, and Division
-- Clear and delete functionality
-- Responsive and simple user interface
-- Displays the calculation result instantly
+---
 
-## Technologies Used
+### 3. Music Player
+An interactive music player with playlist support.
+- **Tech Stack:** HTML, CSS, JavaScript,tailwindcss
+- **Features:**
+  - Play, pause, next, previous controls
+  - Volume and mute options
+  - Playlist functionality
+  - Responsive design
+- **Folder:** `/codeAlpha_musicplayer`
 
-- HTML
-- CSS
-- JavaScript
+---
 
-## How to Use
-
-1. Enter numbers using the calculator buttons.
-2. Select an arithmetic operation.
-3. Enter the second number.
-4. Press `=` to see the result.
-5. Use `C` or `Clear` to reset the calculation.
-
-## Project
-
-This project was created to practice JavaScript logic, DOM manipulation, and basic web development.
+## 🚀 How to Run Projects
+1. Clone the repository:
+2. ```bash
+   git clone https://github.com/suhani-rawat/codealpha_tasks.git
+   ```bash
+   git clone https://github.com/username/codealpha_tasks.git
