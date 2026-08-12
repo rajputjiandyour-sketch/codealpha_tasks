@@ -21,7 +21,7 @@ A simple and responsive Calculator App built using HTML, CSS, and JavaScript.
 2. Select an arithmetic operation.
 3. Enter the second number.
 4. Press `=` to see the result.
-5. Use `C` or `Clear` to reset the calculation.
+5. Use  `Clear` to reset the calculation.
 
 ## Project
 
