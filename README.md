@@ -15,12 +15,20 @@ A JavaScript-based calculator that supports basic arithmetic and operator preced
 
 ---
 
-### 3. Music Player
-An interactive music player with playlist support.
-- **Tech Stack:** HTML, CSS, JavaScript,tailwindcss
+### 2. Portfolio Website
+A personal portfolio website to showcase my projects, skills, and contact information.
+- **Tech Stack:** HTML, CSS, JavaScript
 - **Features:**
-  - Play, pause, next, previous controls
-  - Volume and mute options
+  - Responsive design for mobile and desktop
+  - Interactive navigation bar
+  - Project showcase with links
+ 
+  - ### 4. Music Player
+An interactive music player with playlist support.
+- **Tech Stack:** HTML, CSS, JavaScript,Tailwindcss
+- **Features:**
+  - Play, pause, next, previous controls, autoplay
+  - Volume 
   - Playlist functionality
   - Responsive design
 - **Folder:** `/codeAlpha_musicplayer`
@@ -29,7 +37,5 @@ An interactive music player with playlist support.
 
 ## 🚀 How to Run Projects
 1. Clone the repository:
-2. ```bash
-   git clone https://github.com/suhani-rawat/codealpha_tasks.git
    ```bash
-   git clone https://github.com/username/codealpha_tasks.git
+   git clone https://github.com/suhani-rawat/codealpha_tasks.git
