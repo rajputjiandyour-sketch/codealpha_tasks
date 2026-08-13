@@ -436,7 +436,7 @@ font-size: 14px;
 }
 #header{
     background-image: url("responsiveSuhani.jpg");
-    background-position: right center;
+    background-position: calc(100% + 50px);
     background-repeat: no-repeat;
     background-size: contain ;
     
